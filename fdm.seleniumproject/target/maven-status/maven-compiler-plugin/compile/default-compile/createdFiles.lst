@@ -1,0 +1,6 @@
+Pages\CreditCardsPage.class
+extraUtilities\DriverUtilities.class
+Pages\LocatorPage.class
+Pages\SignInPage.class
+extraUtilities\BrowserUtilities.class
+extraUtilities\ConfigurationReader.class
